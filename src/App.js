@@ -1,24 +1,34 @@
-import logo from './logo.svg';
-import './App.css';
+import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
+import DashboardRouter from './pages/Dashboard/DashboardRouter';
+import OnboardingRouter from './pages/Onboarding/Onboarding';
+import Login from './pages/Login/Login'; // ✅ IMPORTADO
 
 function App() {
+  const token = localStorage.getItem('authToken');
+  const onboardingCompletado = localStorage.getItem('onboardingCompletado') === 'true';
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <BrowserRouter>
+      <Routes>
+        <Route
+          path="/"
+          element={
+            token && onboardingCompletado
+              ? <Navigate to="/home" />
+              : <Navigate to="/pantalla1" />
+          }
+        />
+
+        {/* Login */}
+        <Route path="/login" element={<Login />} /> {/* ✅ SUMADO */}
+
+        {/* Onboarding */}
+        <Route path="/pantalla1/*" element={<OnboardingRouter />} />
+
+        {/* Dashboard */}
+        <Route path="/*" element={<DashboardRouter />} />
+      </Routes>
+    </BrowserRouter>
   );
 }
 

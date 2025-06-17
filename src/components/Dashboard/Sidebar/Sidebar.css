@@ -1,0 +1,155 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 260px;
+  min-height: 100vh; /* se adapta a toda la pantalla */
+  background: white;
+  font-family: 'Montserrat', sans-serif;
+  padding: 20px 15px;
+  box-sizing: border-box;
+  overflow-y: hidden; /* evita scroll */
+}
+
+
+.logo-container {
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.logo-container img {
+  max-width: 60px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+ul {
+  flex: 1;
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+li {
+  margin: 0;
+}
+
+/* Links normales */
+.link-sidebar {
+  text-decoration: none;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.link-sidebar:hover {
+  background: #333;
+  color: white;
+}
+
+/* "Muy pronto" */
+.link-soon-sidebar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.link-soon-sidebar:hover {
+  background: #333;
+}
+
+.link-soon-sidebar:hover .soon-link {
+  color: white;
+}
+
+.soon-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #333;
+  transition: all 0.3s ease;
+}
+
+.soon-label {
+  background: #F2FF8C;
+  color: #333;
+  font-size: 9px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  margin-left: 8px;
+}
+
+/* Dropdown principal */
+.dropdown-sidebar {
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: all 0.3s ease;
+  color: #333;
+}
+
+.dropdown-sidebar:hover {
+  background: #333;
+  color: white;
+}
+
+.dropdown-text {
+  flex: 1;
+  margin-left: 10px;
+}
+
+/* Submenú */
+.sub-menu {
+  margin-top: 4px;
+  margin-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sub-link-sidebar {
+  text-decoration: none;
+  color: #333;
+  padding: 8px 10px;
+  display: block;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.sub-link-sidebar:hover {
+  background: #333;
+  color: white;
+}
+
+/* Logout */
+.logout {
+  margin-top: 20px;
+  font-size: 14px;
+  text-align: center;
+  cursor: pointer;
+  padding: 12px;
+  border-radius: 6px;
+  color: #333;
+  transition: all 0.3s ease;
+}
+
+.logout:hover {
+  background: #333;
+  color: white;
+}

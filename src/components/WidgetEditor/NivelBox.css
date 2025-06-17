@@ -1,0 +1,72 @@
+.nivel-box {
+  background: var(--color-primario);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  padding: 30px;         /* ⬆️ antes era 16px */
+  margin-bottom: 20px;
+  font-family: 'Montserrat', sans-serif;
+  color: white;
+  box-sizing: border-box;
+}
+
+
+.nivel-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.nivel-top:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.nivel-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nivel-icon {
+  width: 36px;
+  height: 36px;
+}
+
+.nivel-title {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.nivel-arrow {
+  font-size: 14px;
+}
+
+.nivel-divider {
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  margin: 12px 0;
+}
+
+.nivel-descripcion {
+  font-size: 15px;
+  line-height: 1.4;
+  color: white;
+  margin-bottom: 14px;
+}
+
+.nivel-barra {
+  width: 100%;
+  height: 10px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.nivel-progreso {
+  height: 100%;
+  background: #5d3fc4;
+  border-radius: 10px 0 0 10px;
+}

@@ -1,0 +1,73 @@
+/* 🧾 Card de datos de cuenta */
+.datos-cuenta-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 600px;
+  position: relative;   /* 💥 clave para que la tuerca se posicione encima */
+  overflow: visible;
+}
+
+/* ⚙️ Tuerca grande sobresaliendo */
+.icono-tuerca {
+  position: absolute;
+  top: -35px;     /* sobresale arriba */
+  right: -20px;   /* sobresale a la derecha */
+  height: 100px;  /* tamaño grande */
+  z-index: 1;
+}
+
+.datos-cuenta-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* 🏷️ Labels de campos */
+.datos-cuenta-card label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #444;
+}
+
+/* ✏️ Inputs */
+.datos-cuenta-card input {
+  padding: 10px 12px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* ↔️ Distribución horizontal de inputs */
+.datos-cuenta-row {
+  display: flex;
+  gap: 16px;
+}
+
+.datos-cuenta-row > div {
+  flex: 1;
+}
+
+/* ✅ Botón verde reutilizable */
+.boton-verde {
+  background: #333;
+  color: white;
+  font-weight: 600;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin-top: 8px;
+}
+
+.boton-verde:hover {
+  background: #444;
+}

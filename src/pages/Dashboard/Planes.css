@@ -1,0 +1,301 @@
+/* CONTENEDOR GENERAL */
+.planesui-container {
+  padding: 40px;
+  background: #f5f6f6;
+  min-height: 100vh;
+  text-align: center;
+}
+
+.planesui-title {
+  font-size: 44px;
+  font-weight: 500;
+  margin-bottom: 35px;
+  color: #333;
+  text-align: left;
+  font-weight: 700;
+}
+
+.planesui-title strong {
+  font-weight: 400;
+}
+
+/* TOGGLE */
+.planesui-toggle {
+  margin-bottom: 32px;
+  font-size: 14px;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.planesui-toggle span {
+  cursor: pointer;
+}
+
+.planesui-toggle .planesui-active {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+/* SWITCH NUEVO */
+.planesui-toggle-switch {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 62px;
+  font-size: 14px;
+  color: #333;
+}
+
+.planesui-active-label {
+  font-weight: 600;
+  color: #333;
+}
+
+.planesui-switch {
+  width: 50px;
+  height: 24px;
+  background-color: #ddd;
+  border-radius: 50px;
+  position: relative;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.planesui-slider {
+  width: 20px;
+  height: 20px;
+  background-color: #333;
+  border-radius: 50%;
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  transition: all 0.3s ease;
+}
+
+.planesui-slider.anual {
+  left: 28px;
+}
+
+/* GRILLA Y WRAPPERS */
+.planesui-grid {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.planesui-card-wrapper {
+  display: flex;
+  justify-content: center;
+  flex: 1 1 280px;
+  max-width: 280px;
+  min-height: 540px;
+  padding: 0;
+  font-weight: 700;
+  position: relative;
+}
+
+/* PLAN ACTUAL */
+.planesui-actual {
+  border: 1px solid #333;
+  border-radius: 42px;
+  padding: 24px 8px 8px 8px;
+}
+
+/* CARD BASE */
+.planesui-card {
+  font-size: 25px;
+  background: #fff;
+  border-radius: 42px;
+  padding: 24px;
+  width: 100%;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.planesui-starter {
+  background: #E3E3E3;
+}
+
+.planesui-pro {
+  background: #333;
+  color: white;
+}
+
+.planesui-pro h3,
+.planesui-pro .planesui-price,
+.planesui-pro .planesui-list li {
+  color: white;
+}
+
+.planesui-pro--destacada {
+  transform: scale(1.04);
+  z-index: 2;
+}
+
+.planesui-elite {
+  background: #E3E3E3;
+}
+
+/* PRECIO */
+.planesui-price {
+  font-size: 30px;
+  font-weight: 600;
+  margin: 12px 0;
+  padding-bottom: 5px;
+}
+
+/* LISTA DE BENEFICIOS */
+.planesui-list {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.planesui-list li {
+  font-size: 13.5px;
+  margin-bottom: 10px;
+  color: #333;
+  display: flex;
+  align-items: center;
+  line-height: 1.5;
+  gap: 8px;
+}
+
+.planesui-pro .planesui-list li {
+  color: #fff;
+}
+
+.planesui-elite .planesui-list li {
+  align-items: flex-start !important;
+  text-align: left;
+  line-height: 1.4;
+}
+
+/* ICONOS */
+.planesui-icon {
+  flex-shrink: 0;
+  border-radius: 50%;
+  padding: 1px;
+}
+
+.planesui-icon.light {
+  color: #333;
+  background: #E3E3E3;
+}
+
+.planesui-icon.dark {
+  color: #E3E3E3;
+  background: #333;
+}
+
+/* BOTONES */
+.planesui-button {
+  background: #333;
+  color: white;
+  padding: 10px 16px;
+  font-size: 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 12px;
+}
+
+.planesui-button.white {
+  background: #fff;
+  color: #333;
+  border: 1px solid #fff;
+}
+
+/* BADGE PLAN ACTUAL */
+.planesui-badge {
+  position: absolute;
+  background: #f5f6f6;
+  top: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 15px;
+  padding: 2px 6px;
+  border: 1px solid #333;
+  color: #333;
+  border-radius: 4px;
+  font-weight: 500;
+}
+
+/* MÁS POPULAR CON LISTÓN 3D */
+.planesui-label-popular {
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #c769a3;
+  color: white;
+  font-size: 12px;
+  padding: 6px 18px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-radius: 6px;
+  z-index: 2;
+  box-shadow: inset 0 -2px 4px rgba(0,0,0,0.2), 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.planesui-label-popular::before,
+.planesui-label-popular::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 0;
+  height: 0;
+  border-top: 8px solid transparent;
+  border-bottom: 8px solid transparent;
+}
+
+.planesui-label-popular::before {
+  left: -10px;
+  border-right: 10px solid #c769a3;
+}
+
+.planesui-label-popular::after {
+  right: -10px;
+  border-left: 10px solid #c769a3;
+}
+
+/* PRUEBA GRATIS */
+.planesui-free {
+  color: #fff;
+  padding: 14px 12px;
+  border: 2px solid #ffffff;
+  border-radius: 10px;
+  font-size: 16px;
+  text-align: center;
+  font-weight: bold;
+  margin: 16px 0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.planesui-free span {
+  display: block;
+  font-size: 15px;
+  color: #dbdbdb;
+  font-weight: 400;
+  margin-top: 4px;
+}
+
+/* TÍTULOS DE CARDS */
+.planesui-card h3 {
+  font-size: 30px;
+  font-weight: 400;
+  margin: 0 0 18px 0;
+  color: #333;
+}
+
+.planesui-pro h3 {
+  color: #fff;
+}

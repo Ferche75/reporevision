@@ -1,0 +1,72 @@
+.card-ciclo-linea {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  gap: 10px;
+  width: 100%;
+  max-width: 1000px;
+  margin: 16px auto 0;
+  overflow-x: hidden;
+}
+
+.card-etapa-mini {
+  background: white;
+  color: black;
+  border-radius: 12px;
+  padding: 10px;
+  width: 180px;
+  font-size: 12px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+  flex-shrink: 0;
+}
+
+.etapa-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.etapa-top img {
+  width: 35px;
+  height: 35px;
+}
+
+.clientes-label {
+  color: #888;
+  margin-top: 4px;
+}
+
+.clientes-num {
+  font-weight: 700;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* Barra con texto centrado */
+.barra-etapa {
+  background: #d9d9d9;
+  height: 18px;
+  border-radius: 40px;
+  margin-top: 8px;
+  position: relative;
+  overflow: hidden;
+}
+
+.barra-activa {
+  background: #333;
+  height: 100%;
+  border-radius: 40px;
+  transition: width 0.3s ease;
+}
+
+.barra-numero {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 11px;
+  font-weight: bold;
+  pointer-events: none;
+}

@@ -1,0 +1,70 @@
+.card-ltv {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  width: auto;
+  max-width: 300px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+  gap: 12px;
+}
+
+
+.titulo-ltv {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0;
+  color: #333;
+}
+
+.titulo-ltv .sub {
+  font-weight: 400;
+  font-size: 13px;
+  color: #555;
+}
+
+/* ✅ Centramos el bloque con el valor y el texto */
+.contenido-central {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  flex-grow: 1;
+  justify-content: center;
+  
+}
+
+.valor-ltv {
+  font-size: 65px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 1px;
+}
+
+.texto-estimado {
+  font-size: 18px;
+  color: #666;
+  margin: 0;
+}
+
+/* ✅ El bloque inferior se mantiene abajo */
+.ltv-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #111;
+  margin-top: auto;
+}
+
+.icono-verde {
+  color: #0c924c;
+  width: 16px;
+  height: 16px;
+}

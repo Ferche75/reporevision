@@ -1,0 +1,151 @@
+.datos-widget {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 32px 24px;
+  border-radius: 20px;
+  font-family: 'Arial', sans-serif;
+  max-width: 560px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.datos-titulo {
+  font-size: 35px;
+  font-weight: 400;
+  color: #111;
+  margin: 0;
+}
+
+.datos-subtitulo {
+  font-size: 18px;
+  color: #444;
+  margin: -12px 0 8px;
+}
+
+/* 🟦 MiniCards */
+.mini-card {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px 20px;
+  gap: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  position: relative;
+}
+
+.mini-card img {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+}
+
+.mini-texto {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.mini-titulo {
+  font-size: 15px;
+  font-weight: 600;
+  color: #222;
+  margin: 0;
+}
+
+.mini-descripcion {
+  font-size: 13px;
+  color: #666;
+  margin: 0;
+}
+
+.mini-editar {
+  background-color: #9b79f6;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.mini-editar:hover {
+  background-color: #845de6;
+}
+
+.color-preview {
+  width: 40px;
+  height: 12px;
+  border-radius: 6px;
+  margin-top: 4px;
+}
+.mini-texto-horizontal {
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.mini-select {
+  padding: 6px 10px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+.subir-archivo {
+  background-color: #9b79f6;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  display: inline-block;
+}
+.grupo-botones-logo {
+  display: flex;
+  gap: 8px;
+}
+
+.eliminar-logo {
+  background-color: #e94f4f;
+}
+
+.eliminar-logo:hover {
+  background-color: #d43c3c;
+}
+.color-pickers {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.color-pickers input[type="color"] {
+  border: none;
+  width: 48px;
+  height: 32px;
+  border-radius: 6px;
+  cursor: pointer;
+  padding: 0;
+  background: none;
+}
+
+.color-pickers-preview {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.color-pickers-preview div {
+  width: 48px;
+  height: 32px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+

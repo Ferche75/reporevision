@@ -1,0 +1,39 @@
+.contenedor-analitica {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background-color: #F5F6F6;
+  overflow-x: hidden; /* evita scroll horizontal */
+}
+
+.header-analitica {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.titulo-analitica {
+  font-size: 24px;
+  font-weight: 700;
+  color: #333;
+  margin: 0;
+}
+
+
+.fila-analitica {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px; /* ✅ ajustado para permitir tres cards lado a lado */
+  width: 100%;
+  justify-content: flex-start;
+}
+
+.fila-analitica > * {
+  flex: unset;
+}
+
+

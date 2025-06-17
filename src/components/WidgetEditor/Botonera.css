@@ -1,0 +1,42 @@
+.botonera-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;            /* ⬆️ Espacio entre los botones */
+  width: 100%;
+  margin-bottom: 32px;  /* ⬆️ Más aire con el bloque de abajo */
+}
+
+
+.boton {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-transform: uppercase;
+  padding: 22px 20px; /* ⬆️ antes era 14px → ahora más alto */
+  border-radius: 14px;
+  font-size: 17px;
+  font-weight: 600;
+  font-family: 'Montserrat', sans-serif;
+  border: none;
+  cursor: pointer;
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.25);
+  color: #9f7bff;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  transition: background 0.3s ease;
+}
+
+
+.boton-violeta {
+  background: var(--color-primario);
+  color: var(--color-secundario);
+}
+
+.boton-blanco {
+  background: var(--color-secundario);
+  color: var(--color-primario);
+}
+
+.flecha-icon {
+  font-size: 14px;
+}

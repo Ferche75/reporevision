@@ -1,0 +1,86 @@
+.puntos-card-inferior {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.puntos-inferior-titulo {
+  font-size: 15px;
+  font-weight: 600;
+  color: #222;
+  margin: 0;
+}
+
+/* LISTA DE TOP CLIENTES */
+.puntos-top-lista {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+}
+
+.puntos-top-lista li {
+  display: flex;
+  justify-content: space-between;
+}
+
+.puntos-nombre {
+  font-weight: 600;
+  color: #111;
+}
+
+.puntos-detalle {
+  color: #666;
+}
+
+/* VALOR GRANDE CENTRAL */
+.puntos-valor-grande {
+  font-size: 42px;
+  font-weight: 700;
+  color: #111;
+  text-align: center;
+  margin-top: 4px;
+}
+
+/* CONTENEDOR PARA CENTRAR VALOR + SUBTEXTO */
+.puntos-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+
+/* TEXTO DEBAJO DEL VALOR */
+.puntos-sub {
+  font-size: 13px;
+  color: #555;
+  margin: 0;
+  text-align: center;
+}
+
+/* VARIACIÓN + INDICADOR */
+.puntos-variacion {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.puntos-variacion.positiva {
+  color: #137333;
+}
+
+/* PIE DE CARD */
+.puntos-pie {
+  font-size: 13px;
+  color: #777;
+  text-align: center;
+}

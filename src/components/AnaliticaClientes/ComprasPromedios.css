@@ -1,0 +1,53 @@
+.compras-promedios-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  max-width: 260px;
+  box-sizing: border-box;
+}
+
+.compras-promedios-titulo {
+  font-size: 18px;
+  font-weight: 600;
+  color: #222;
+  margin: 0;
+  text-align: center;
+}
+
+.compras-promedios-total {
+  font-size: 45px;
+  font-weight: 700;
+  color: #111;
+  padding-bottom: 5px;
+}
+
+.compras-promedios-detalle {
+  display: flex;
+  gap: 20px;
+  background: #f7f7f700;
+  border-radius: 10px;
+  border: 1px solid #eee;
+  padding: 8px 16px;
+}
+
+.compras-promedios-columna {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.compras-promedios-etiqueta {
+  font-size: 13px;
+  color: #555;
+}
+
+.compras-promedios-valor {
+  font-size: 16px;
+  font-weight: 600;
+  color: #111;
+}

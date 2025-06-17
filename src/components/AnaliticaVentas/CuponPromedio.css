@@ -1,0 +1,89 @@
+.card-cupon {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  padding: 16px 20px;
+  width: 100%;
+  max-width: 470px;
+  color: #333;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+
+
+.titulo-cupon {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 4px 0 16px;
+  text-align: center;
+}
+
+.cupon-layout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  border-top: 1px solid transparent;
+  border-bottom: 1px solid transparent;
+}
+
+/* Bloques laterales */
+.cupon-izquierda,
+.cupon-derecha {
+  flex: 1 1 45%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center; /* 👈 centrado horizontal */
+  min-width: 180px;
+  padding: 0 16px;
+}
+
+.cupon-izquierda {
+  border-right: 1px solid #ddd;
+}
+
+.valor-cupon {
+  font-size: 2.2rem;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.texto-cupon {
+  font-size: 1rem;
+  margin-top: 4px;
+  text-align: center;
+}
+
+/* Datos alineados */
+.bloque-dato {
+  text-align: center;       /* 👈 centrado de texto */
+  margin-bottom: 12px;
+}
+
+.bloque-dato strong {
+  font-size: 1.3rem;
+  display: block;
+  line-height: 1.1;
+}
+
+.bloque-dato span {
+  font-size: 0.85rem;
+  color: #333;
+  display: block;
+  line-height: 1.3;
+}
+
+/* Línea divisoria y nota inferior */
+.linea-horizontal {
+  height: 1px;
+  background-color: #ddd;
+  margin: 8px 0;
+  width: 100%;
+}
+
+.nota-inferior {
+  text-align: center;
+  font-size: 0.75rem;
+  color: #777;
+  margin-top: 16px;
+}

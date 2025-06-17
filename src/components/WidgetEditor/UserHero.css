@@ -1,0 +1,51 @@
+.user-hero {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    padding: 0 16px;
+  }
+  
+  .avatar-container {
+    position: relative;
+    width: 64px;
+    height: 64px;
+  }
+  
+  .avatar-img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+  
+  .editar-icon {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: white;
+    padding: 3px;
+    cursor: pointer;
+  }
+  
+  
+  .texto-usuario {
+    color: white;
+  }
+  
+  .nombre-usuario {
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0;
+  }
+  
+  .nivel-usuario {
+    font-size: 18px;
+    margin: 4px 0 0 0;
+    opacity: 0.85;
+  }
+  

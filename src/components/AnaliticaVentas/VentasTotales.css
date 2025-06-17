@@ -1,0 +1,118 @@
+/* 🎯 Contenedor general de la card */
+.ventas-totales-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px 24px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  width: auto;            /* ✅ esto cambia todo */
+  max-width: 440px;
+  flex-shrink: 0;
+  box-sizing: border-box;
+}
+
+
+
+/* 🧾 Título principal */
+.titulo {
+  font-size: 15px;
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+}
+
+/* 🔁 Contenedor horizontal: leyendas + gráfico */
+.grafico-flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  position: relative;
+}
+
+/* 📍 Leyendas generales izquierda / derecha */
+.leyenda-izquierda,
+.leyenda-derecha {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 22px;
+  font-size: 14px;
+  color: #444;
+  text-align: center;
+  min-width: 70px;
+}
+
+/* 🎨 Estilos únicos por leyenda */
+.leyenda-frequent {
+  margin-top: -30px;
+  margin-left: 20px;
+}
+.leyenda-on-time {
+  margin-top: 30px;
+  margin-left: 10px;
+}
+.leyenda-returning {
+  margin-top: -80px;
+  margin-left: -60px;
+}
+
+/* 📋 Cada bloque de leyenda */
+.linea-detalle {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+/* 🔤 Nombre del tipo de venta */
+.texto-detalle-nombre {
+  font-weight: 500;
+}
+
+/* 💲 Valor numérico de ese tipo de venta */
+.texto-detalle-valor {
+  font-weight: normal;
+}
+
+/* 📈 Contenedor del gráfico (donut) */
+.grafico-wrapper {
+  position: relative;
+  width: 250px;
+  height: 250px;
+}
+.grafico-wrapper *:focus {
+  outline: none !important;
+}
+
+/* 💬 Texto centrado dentro del círculo */
+.total-label {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  pointer-events: none;
+}
+
+/* 💲 Número grande (ej: $28.247) */
+.total-monto {
+  font-size: 24px;
+  font-weight: 700;
+  color: #111;
+}
+
+/* 🏷️ Palabra “Total” debajo */
+.total-texto {
+  font-size: 14px;
+  font-weight: 500;
+  color: #444;
+}
+
+/* 📊 Texto del porcentaje debajo del gráfico */
+.subtexto {
+  font-size: 13px;
+  color: #888;
+  text-align: left;
+  margin-left: 4px;
+}

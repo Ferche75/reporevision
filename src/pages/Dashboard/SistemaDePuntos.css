@@ -1,0 +1,36 @@
+.sistema-puntos-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px 32px;
+  box-sizing: border-box;
+  background-color: #F5F6F6;
+}
+
+/* Título general */
+.titulo-seccion {
+  font-size: 24px;
+  font-weight: 600;
+  color: #111;
+  margin-bottom: 0;
+}
+
+/* Primera fila: Niveles y Cómo sumar */
+.fila-superior {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+/* Segunda fila: Referidos */
+.fila-inferior {
+  width: 100%;
+}
+
+/* Forzamos que cada card tenga un ancho fijo responsivo */
+.fila-superior > * {
+  flex: 1;
+  min-width: 300px;
+  max-width: 600px;
+}

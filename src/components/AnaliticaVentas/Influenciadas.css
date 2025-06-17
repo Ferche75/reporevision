@@ -1,0 +1,79 @@
+.card-influenciadas {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  padding: 24px;
+  width: 100%;
+  max-width: 470px;
+  color: #333;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+
+.titulo-influ {
+  font-size: 20px;
+  font-weight: 700;
+  margin-top: 4px;         /* Menos espacio arriba */
+  margin-bottom: 24px;     /* Más espacio abajo */
+  text-align: center;
+}
+
+/* ─────── Barra base ─────── */
+.barra-linea {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  height: 44px;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 14px;
+  width: 100%;
+  background-color: #EEEEEE; /* Fondo general unificado */
+}
+
+/* Parte rellena dinámica */
+.barra-registro {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  z-index: 1;
+  border-radius: 8px 0 0 8px;
+  transition: width 0.4s ease;
+}
+
+/* Variantes por tipo */
+.barra-registro.barra-registrado {
+  background-color: #A9D7F1; /* azul claro */
+}
+
+.barra-registro.barra-sinregistrar {
+  background-color: #F1A9A0; /* rojo claro */
+}
+
+/* Texto dentro de la barra */
+.barra-texto {
+  position: relative;
+  z-index: 2;
+  color: #333;
+  font-size: 1rem;
+  font-weight: 600;
+  text-align: left;
+  line-height: 1.2;
+  padding-left: 12px;
+  max-width: 90%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Porcentaje flotante */
+.barra-porcentaje {
+  position: absolute;
+  right: 12px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #333;
+  z-index: 2;
+}

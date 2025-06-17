@@ -1,0 +1,23 @@
+.plus-box {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  cursor: pointer;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.plus-img {
+  width: 100%;
+  display: block;
+  border-radius: 16px;
+}
+
+.plus-arrow {
+  position: absolute;
+  top: 80%;
+  right: 16px;
+  transform: translateY(-50%);
+  font-size: 14px;
+  color: white;
+}

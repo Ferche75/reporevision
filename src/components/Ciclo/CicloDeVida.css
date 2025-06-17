@@ -1,0 +1,106 @@
+.ciclo-gran-card {
+  display: flex;
+  max-width: 1000px;
+  margin: 0 auto;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.ciclo-mitad {
+  width: 50%;
+  min-height: 340px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.blanco {
+  background: #ffffff;
+}
+
+.negro {
+  background: #333;
+  color: white;
+  padding: 24px;
+  display: block;
+  border-radius: 0 16px 16px 0;
+}
+
+
+.header-etapa {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.etapa-identidad {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.etapa-identidad img {
+  width: 52px;
+  height: 52px;
+}
+
+.etapa-identidad strong {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.header-etapa button {
+  background: white;
+  border: none;
+  padding: 6px;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.etapa-detalle {
+  font-size: 13px;
+  color: #ccc;
+  line-height: 1.4;
+  margin-bottom: 16px;
+  white-space: pre-line;
+}
+
+.lista-valores {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.lista-valores div {
+  display: flex;
+  flex-direction: column;
+}
+
+.lista-valores span {
+  font-size: 12px;
+  color: #aaa;
+  margin-bottom: 4px;
+}
+
+.lista-valores strong {
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+}
+
+.svg-wrapper {
+  max-width: 400px;
+  width: 100%;
+}
+
+.esquema-svg {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}

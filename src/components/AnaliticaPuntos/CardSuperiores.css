@@ -1,0 +1,121 @@
+/* 🧱 Estilo general de la card */
+.puntos-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 6px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* 🔤 Título superior de cada card */
+.puntos-card-titulo {
+  font-size: 15px;
+  font-weight: 600;
+  color: #222;
+  margin: 0;
+}
+
+/* 🔢 Número principal (ej. 480,500 o 134,791) */
+.puntos-card-cifra {
+  font-size: 36px;
+  font-weight: 700;
+  color: #111;
+}
+
+/* 📝 Texto debajo del número (ej. Puntos totales) */
+.puntos-card-sub {
+  font-size: 13px;
+  color: #666;
+}
+
+/* 🧾 Pie final (ej. Promedio: 480 pts por cliente) */
+.puntos-card-pie {
+  font-size: 13px;
+  color: #555;
+  margin-top: 4px;
+}
+
+/* ✅ Badge de variación (+12%) */
+.puntos-card-badge {
+  background: #e8f5e9;
+  color: #137333;
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+/* 🟣 Contenedor del donut */
+.puntos-card-donut {
+  position: relative;      /* para que todo lo posicionado adentro se ubique respecto a este */
+  width: 120px;
+  height: 120px;
+  margin-top: 8px;
+}
+
+/* 🎯 Centro del donut (ej. 134,791 Total puntos) */
+.puntos-donut-centro {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); /* centra perfectamente */
+  font-weight: 700;
+  color: #111;
+  font-size: 17px;
+  line-height: 1.2;
+  text-align: center;
+}
+
+/* 📝 Texto más chico debajo del total (ej. Total puntos) */
+.puntos-donut-centro span {
+  font-size: 11px;
+  color: #777;
+  font-weight: 400;
+}
+
+/* 🏷️ Etiquetas a los costados del donut */
+.puntos-donut-label {
+  position: absolute;
+  top: -10px;              /* sube las etiquetas un poco más arriba que el gráfico */
+  font-size: 11px;
+  line-height: 1.2;
+  color: #333;
+  text-align: center;
+  width: 80px;
+}
+
+/* ⬅️ Etiqueta izquierda (sin canjear) */
+.puntos-label-izquierda {
+  left: -70px;             /* aleja hacia la izquierda */
+  padding-top: 20px;
+}
+
+/* ➡️ Etiqueta derecha (canjeados) */
+.puntos-label-derecha {
+  right: -70px;            /* aleja hacia la derecha */
+  padding-top: 20px;
+}
+
+/* 🆔 Línea de arriba de cada etiqueta (ej. "Puntos sin Canjear") */
+.etiqueta-titulo {
+  font-weight: 400;
+  font-size: 11px;
+}
+
+/* 💰 Línea de abajo con el valor (ej. $53.371) */
+.etiqueta-valor {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  color: #000;
+}
+.recharts-surface:focus {
+  outline: none;
+}

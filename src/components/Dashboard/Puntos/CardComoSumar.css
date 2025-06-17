@@ -1,0 +1,58 @@
+.card-sumar-puntos {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  position: relative;
+  font-family: 'Montserrat', sans-serif;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  overflow: visible; /* 💥 clave para permitir desborde del diamante */
+}
+
+.icono-diamante {
+  position: absolute;
+  top: -30px;  /* sobresale más */
+  right: -15px;
+  height: 100px;
+  z-index: 1;
+}
+
+.card-sumar-puntos h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.texto-descripcion {
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 10px;
+}
+
+.lista-acciones {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 15px;
+}
+
+.lista-acciones li {
+  font-size: 14px;
+  margin-bottom: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.icono-editar {
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn-agregar {
+  font-size: 14px;
+  background: #333;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  cursor: pointer;
+}

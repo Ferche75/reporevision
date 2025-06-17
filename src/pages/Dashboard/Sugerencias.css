@@ -1,0 +1,35 @@
+.sugerencias {
+  padding: 40px 24px;
+  background: #f5f6f6;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.sugerencias-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.sugerencias-header h2 {
+  font-size: 32px;
+  margin: 0;
+  font-weight: 600;
+  color: #111;
+}
+
+.sugerencias-header p {
+  font-size: 18px;
+  margin: 4px 0 0;
+  color: #444;
+  padding-bottom: 20px;
+}
+
+.sugerencias-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+}
+

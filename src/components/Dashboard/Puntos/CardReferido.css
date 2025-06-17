@@ -1,0 +1,136 @@
+.card-referido {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 10px;
+  position: relative;
+  font-family: 'Montserrat', sans-serif;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.card-referido.deshabilitado {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.icono-manos {
+  position: absolute;
+  top: 5px;
+  right: 10px;
+  height: 60px;
+}
+
+.header-referido {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.toggle-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #333;
+}
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 34px;
+  height: 18px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: #ccc;
+  border-radius: 30px;
+  transition: 0.2s;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 14px;
+  width: 14px;
+  left: 2px;
+  bottom: 2px;
+  background-color: white;
+  border-radius: 50%;
+  transition: 0.2s;
+}
+
+.switch input:checked + .slider {
+  background-color: #333;
+}
+
+.switch input:checked + .slider:before {
+  transform: translateX(16px);
+}
+
+.card-referido h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 10px 0 20px;
+}
+
+.inputs-referido {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.inputs-referido div {
+  flex: 1;
+  min-width: 180px;
+}
+
+.inputs-referido label {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 4px;
+  display: block;
+}
+
+.inputs-referido input {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.inputs-referido small {
+  font-size: 12px;
+  color: #777;
+}
+
+.boton-guardar {
+  margin-top: 20px;
+}
+
+.boton-guardar button {
+  background: #333;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+.card-referido.deshabilitado {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.card-referido.deshabilitado .switch {
+  pointer-events: auto; /* solo el switch funciona */
+}

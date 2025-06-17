@@ -1,0 +1,39 @@
+/* 🌐 Card de preferencias del negocio */
+.preferencias-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 600px;
+}
+
+.preferencias-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.preferencias-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.preferencias-grid select {
+  padding: 10px 12px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.cerrar-sesion {
+  font-size: 14px;
+  color: #d32f2f;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 10px;
+}

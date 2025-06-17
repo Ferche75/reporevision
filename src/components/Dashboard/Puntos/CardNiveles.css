@@ -1,0 +1,60 @@
+.card-niveles {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  font-family: 'Montserrat', sans-serif;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.card-niveles h3 {
+  margin: 0 0 15px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}
+
+.card-niveles table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 15px;
+}
+
+.card-niveles th,
+.card-niveles td {
+  border: 1px solid #eee;
+  text-align: center;
+  padding: 10px;
+  font-size: 14px;
+}
+
+.card-niveles input {
+  width: 100%;
+  border: none;
+  background: transparent;
+  font-size: 14px;
+  color: #333;
+  font-weight: 500;
+  text-align: center;
+}
+
+.card-niveles input:disabled {
+  color: #666;
+}
+
+.card-niveles input:focus {
+  outline: none;
+  border-bottom: 1px solid #007bff;
+}
+
+.boton-editar {
+  text-align: right;
+}
+
+.boton-editar button {
+  font-size: 13px;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 6px 12px;
+  cursor: pointer;
+}

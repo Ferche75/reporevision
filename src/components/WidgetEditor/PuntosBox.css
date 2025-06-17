@@ -1,0 +1,62 @@
+.puntos-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--color-primario);
+  border-radius: 16px;
+  padding: 24px 16px; /* ✅ aumentamos el alto vertical */
+  color: white;
+  font-family: 'Montserrat', sans-serif;
+  margin-bottom: 20px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+
+.puntos-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+}
+
+.puntos-icon {
+  width: 46px;
+  height: 46px;
+}
+
+.puntos-info {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.puntos-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.puntos-cantidad {
+  font-size: 41px;
+  font-weight: 700;
+  margin: 0;
+  line-height: 1;
+}
+
+.puntos-validez {
+  background: white;
+  color: #333;
+  border-radius: 14px;
+  padding: 4px 10px;
+  font-size: 9px;
+  white-space: nowrap;
+  font-weight: 500;
+  margin-left: 12px;
+}
+
+.puntos-subtitulo {
+  font-size: 12px;
+  margin-top: 6px;
+  opacity: 0.9;
+}

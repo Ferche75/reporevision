@@ -1,0 +1,43 @@
+.analitica-puntos-page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px;
+  box-sizing: border-box;
+  background-color: #F5F6F6;
+}
+
+.analitica-puntos-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.analitica-puntos-titulo {
+  font-size: 20px;
+  font-weight: 700;
+  color: #111;
+  margin: 0;
+}
+
+.analitica-puntos-grid-top {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.analitica-puntos-grid-top > * {
+  flex: 1;
+  min-width: 260px;
+}
+
+.analitica-puntos-grid-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.analitica-puntos-grid-bottom > * {
+  flex: 1;
+  min-width: 260px;
+}

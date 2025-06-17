@@ -1,0 +1,10 @@
+/* 📦 Contenedor general */
+.config-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(480px, 1fr));
+  gap: 10px;
+  padding: 32px;
+  max-width: 1200px;
+  margin: 0 auto;
+  background: #F5F6F6;
+}

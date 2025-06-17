@@ -1,0 +1,35 @@
+.widget-editor-container {
+  display: flex;
+  padding: 32px;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+   background: #f5f6f6;
+}
+
+.editor-panel {
+  flex: 1;
+  max-width: 560px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding-bottom: 10px;
+}
+
+.preview-panel {
+  padding: 0;
+  background: none;
+  box-shadow: none;
+  border-radius: 0;
+}
+
+.widget-scale-wrapper {
+  width: 360px; /* tamaño base del widget real */
+  transform: scale(0.82);
+  transform-origin: top left;
+}
+.boton-align-right {
+  display: flex;
+  justify-content: flex-end; /* ✅ alinea el botón a la derecha */
+  margin-top: 20px;
+}

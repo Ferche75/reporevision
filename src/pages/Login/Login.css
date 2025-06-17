@@ -1,0 +1,144 @@
+* {
+  box-sizing: border-box;
+}
+
+.login-container {
+  width: 100%;
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-content {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 40px;
+  padding: 0 40px;
+  max-width: 1000px;
+  width: 100%;
+  position: relative;
+}
+
+.login-persona {
+  height: 480px;
+  width: auto;
+  position: relative;
+  z-index: 2;
+  margin-right: -70px;
+  transform: translateY(26px);
+}
+
+.login-box {
+  background: white;
+  padding: 28px 32px;
+  border-radius: 14px;
+  box-shadow: 0 6px 40px rgba(0, 0, 0, 0.07);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 340px; /* 🔒 controla el tamaño máximo del formulario */
+  z-index: 1;
+  position: relative;
+  
+}
+
+.login-box h2 {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.login-box label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #222;
+}
+
+.login-box input {
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background-color: #f1f5ff;
+  padding: 10px 12px;
+  width: 100%;
+  outline: none;
+  transition: border 0.2s ease;
+}
+
+.login-box input:focus {
+  border-color: #888;
+}
+
+.password-wrapper {
+  position: relative;
+}
+
+.password-wrapper input {
+  padding-right: 32px;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 16px;
+  color: #555;
+}
+.toggle-password svg {
+  color: #555;
+}
+
+
+.forgot-text {
+  font-size: 13px;
+  color: #666;
+  margin-top: -2px;
+  text-align: center;
+}
+
+.forgot-text span {
+  font-weight: 500;
+  color: #000;
+  cursor: pointer;
+}
+
+.login-btn {
+  background-color: #1a1a1a;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 4px;
+}
+
+.google-login {
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 14px;
+  border-top: 1px solid #eee;
+  padding-top: 14px;
+  color: #444;
+}
+
+.google-login img {
+  height: 18px;
+  width: 18px;
+}
+
+.login-error {
+  color: red;
+  font-size: 13px;
+  margin-top: 6px;
+}

@@ -1,0 +1,39 @@
+.actividad-box {
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  padding: 14px 18px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: #8b6dfd;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+  
+  .actividad-titulo {
+    font-size: 15px;
+    font-weight: 700;
+    margin: 0;
+  }
+  
+  .actividad-desc {
+    font-size: 12px;
+    margin-top: 8px;
+    color: #777;
+  }
+  
+  .actividad-icono {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    padding: 6px 8px;
+    border-radius: 8px;
+    color: #b389f0;
+    cursor: pointer;
+  }
+  

@@ -1,0 +1,21 @@
+.referido-btn {
+  background: var(--color-secundario); /* ✅ fondo dinámico */
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  padding: 14px 18px;
+  margin-bottom: 20px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--color-primario); /* ✅ texto dinámico */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.flecha-icon {
+  font-size: 14px;
+}

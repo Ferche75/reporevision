@@ -1,0 +1,28 @@
+.switch-sugerencias {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  margin: 20px 0 30px 0;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.switch-sugerencias span {
+  cursor: pointer;
+  position: relative;
+  padding-bottom: 4px;
+}
+
+.switch-sugerencias .switch-activo {
+  font-weight: 700;
+}
+
+.switch-sugerencias .switch-activo::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 2px;
+  width: 100%;
+  background: #111;
+}
